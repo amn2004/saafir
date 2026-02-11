@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+.venv/
+
+# Environment Secrets
+.env
+.env.local
+
+# Build files
+.next/
+dist/
+__pycache__/
